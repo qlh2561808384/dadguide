@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>待产包清单</title>
+  <style>
+    :root {
+      color: #1f2933;
+      background: #fff;
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f6f7f9;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 18px 40px;
+      background: #fff;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 30px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 28px 0 12px;
+      padding-top: 14px;
+      border-top: 2px solid #e4e7eb;
+      font-size: 22px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 18px;
+      line-height: 1.3;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    .meta {
+      margin: 0 0 18px;
+      color: #52606d;
+      font-size: 14px;
+    }
+
+    .notice {
+      margin: 16px 0 18px;
+      padding: 12px 14px;
+      border: 1px solid #d9e2ec;
+      border-left: 5px solid #2f80ed;
+      background: #f5f9ff;
+      border-radius: 6px;
+    }
+
+    .legend {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin: 14px 0 24px;
+    }
+
+    .tag {
+      padding: 8px 10px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .must {
+      background: #ffe8e8;
+      color: #9b1c1c;
+    }
+
+    .ask {
+      background: #fff3cd;
+      color: #7a4d00;
+    }
+
+    .later {
+      background: #e7f5ee;
+      color: #176b43;
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      break-inside: avoid;
+      margin: 7px 0;
+      padding: 8px 10px;
+      border: 1px solid #edf0f3;
+      border-radius: 6px;
+      background: #fbfcfd;
+    }
+
+    .box {
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .priority {
+      display: inline-block;
+      min-width: 48px;
+      margin-right: 6px;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 700;
+      vertical-align: 1px;
+    }
+
+    .priority.must {
+      background: #ffe8e8;
+    }
+
+    .priority.ask {
+      background: #fff3cd;
+    }
+
+    .priority.later {
+      background: #e7f5ee;
+    }
+
+    .note {
+      display: block;
+      margin-top: 3px;
+      color: #616e7c;
+      font-size: 13px;
+    }
+
+    .page-break {
+      break-before: page;
+    }
+
+    @page {
+      size: A4;
+      margin: 14mm 12mm;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      main {
+        max-width: none;
+        padding: 0;
+      }
+
+      li {
+        background: #fff;
+      }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>待产包清单</h1>
+  <p class="meta">医院：浙江大学医学院附属妇产科医院余杭院区｜预产期：2026-09-18｜版本：2026-08-01</p>
+
+  <div class="notice">
+    医院官方清单优先。先买必需品，少量备齐；写着“问医院”的东西不要急着囤，问清楚规格和是否必须后再买。
+  </div>
+
+  <div class="legend">
+    <div class="tag must">必须买</div>
+    <div class="tag ask">问医院</div>
+    <div class="tag later">可后补</div>
+  </div>
+
+  <h2>本周先买</h2>
+  <ul>
+    <li><span class="box">□</span><span class="priority must">必须买</span>护理垫 60cm x 90cm，至少 2 包</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>胎心监护带 2 根</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>纸巾、湿巾</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>带重力球吸管杯 1 个</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>NB 码纸尿裤 1 包</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>宝宝帽子 1 个</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>包被 2 个</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>半背衣 52 码 2 件</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>包单 2 个</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>前开口睡衣 2 套</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>拖鞋 1 双，防滑</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>安睡裤 / 产妇卫生巾</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>一次性马桶垫 1 包</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>毛巾 2 条、纯色浴巾 1 条</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>收纳袋、透明文件袋</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>充电宝、2 米以上充电线</li>
+  </ul>
+
+  <h2>官方待产包清单</h2>
+
+  <h3>妈妈手术 / 住院用品</h3>
+  <ul>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>便盆<span class="note">确认是否必须自备。</span></li>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>收腹带<span class="note">确认规格，以及顺产、剖宫产是否不同。</span></li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>护理垫 2 包，60cm x 90cm</li>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>弹力袜<span class="note">确认是否医生评估后再买。</span></li>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>防污垫，棉质防潮防褥疮<span class="note">确认尺寸和是否必须。</span></li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>胎心监护带 2 根</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>纸巾、湿巾</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>吸管杯，带重力球</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>面包 / 蛋糕少量</li>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>清亮无渣流质 / 无渣饮料<span class="note">确认能喝什么、什么时候能喝。</span></li>
+  </ul>
+
+  <h3>宝宝用品</h3>
+  <ul>
+    <li><span class="box">□</span><span class="priority must">必须买</span>尿不湿，NB 码先带少量</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>宝宝帽子 1 个</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>包被 2 个</li>
+  </ul>
+
+  <h3>手术室 / 产房随身包</h3>
+  <ul>
+    <li><span class="box">□</span><span class="priority must">必须买</span>护理垫 4 个，60cm x 90cm</li>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>收腹带 1 条<span class="note">确认是否需要带入手术室 / 产房。</span></li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>尿不湿 2 片，NB 码</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>宝宝帽子 1 个</li>
+  </ul>
+
+  <h2 class="page-break">妈妈住院包</h2>
+  <ul>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>刀纸 1-2 包<span class="note">有些医院要求，有些不用。</span></li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>产妇垫 1-2 包</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>安睡裤 1 包</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>卫生巾，夜用 / 产妇专用</li>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>一次性内裤 1 包<span class="note">确认医院是否建议带。</span></li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>纯色浴巾 1 条</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>毛巾 2 条</li>
+    <li><span class="box">□</span><span class="priority later">可后补</span>吸奶器 1 个<span class="note">先家里备着，是否带去医院再问。</span></li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>月子牙刷 / 软毛牙刷 1 套</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>前开口睡衣 2 套</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>拖鞋 1 双，防滑</li>
+    <li><span class="box">□</span><span class="priority later">可后补</span>帽子 1 个</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>口罩若干</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>袜子 2-3 双，宽松</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>一次性马桶垫 1 包</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>洗漱包 1 套</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>润唇膏 1 支</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>头绳 / 发夹若干</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>出院衣服 1 套，宽松方便穿脱</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>脏衣袋 / 塑料袋 3-5 个</li>
+  </ul>
+
+  <h2>宝宝基础包</h2>
+  <ul>
+    <li><span class="box">□</span><span class="priority must">必须买</span>NB 码纸尿裤 1 包<span class="note">先不要大量囤。</span></li>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>奶瓶 1 个<span class="note">确认医院是否允许或需要。</span></li>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>小桶奶粉 1 罐<span class="note">按喂养计划和医院要求决定。</span></li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>宝宝湿巾 1 包</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>棉柔巾 1 包</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>半背衣 52 码，2 件</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>包单 2 个</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>包被 2 个</li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>帽子 1 个</li>
+    <li><span class="box">□</span><span class="priority ask">问医院</span>食品级不锈钢盆 1 个<span class="note">洗奶瓶使用，先确认是否需要。</span></li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>宝宝出院衣服 1 套<span class="note">按 9 月杭州天气准备薄款。</span></li>
+    <li><span class="box">□</span><span class="priority must">必须买</span>小方巾 / 纱布巾 3-5 条</li>
+    <li><span class="box">□</span><span class="priority later">可后补</span>指甲剪 / 磨甲器 1 个</li>
+  </ul>
+
+  <h2 class="page-break">爸爸陪护包</h2>
+  <ul>
+    <li><span class="box">□</span><span class="priority must">必须带</span>身份证</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>手机，保持有电</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>充电器</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>充电宝，提前充满</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>2 米以上充电线 1-2 根</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>换洗衣物 1-2 套</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>内裤 / 袜子 1-2 套</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>洗漱用品 1 套</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>拖鞋 1 双，防滑</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>口罩若干</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>水杯 1 个</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>零食 / 饮料少量</li>
+    <li><span class="box">□</span><span class="priority must">必须带</span>现金 / 银行卡备用</li>
+    <li><span class="box">□</span><span class="priority later">可后补</span>笔 1 支</li>
+  </ul>
+
+  <h2>证件资料袋</h2>
+  <ul>
+    <li><span class="box">□</span>夫妻双方身份证</li>
+    <li><span class="box">□</span>夫妻双方户口本<span class="note">问医院是否必须。</span></li>
+    <li><span class="box">□</span>夫妻双方结婚证<span class="note">问医院是否必须。</span></li>
+    <li><span class="box">□</span>产妇医保卡 / 医保电子凭证</li>
+    <li><span class="box">□</span>银行卡 1 张</li>
+    <li><span class="box">□</span>孕产检手册</li>
+    <li><span class="box">□</span>孕期所有产检资料</li>
+    <li><span class="box">□</span>近期 B 超、胎心监护、血检等报告</li>
+    <li><span class="box">□</span>医院就诊卡 / 小程序截图</li>
+    <li><span class="box">□</span>住院押金支付方式：手机支付 + 银行卡备用</li>
+  </ul>
+
+  <h2>收纳方式</h2>
+  <ul>
+    <li><span class="box">□</span>证件资料袋：放证件、产检资料、医保、银行卡，放最外层。</li>
+    <li><span class="box">□</span>手术室 / 产房随身包：放护理垫、尿不湿、帽子、收腹带等。</li>
+    <li><span class="box">□</span>妈妈住院包：放衣物、护理用品、洗漱用品。</li>
+    <li><span class="box">□</span>宝宝基础包：放纸尿裤、衣服、包被、湿巾。</li>
+    <li><span class="box">□</span>爸爸陪护包：放充电、换洗、洗漱、零食。</li>
+  </ul>
+
+  <h2 class="page-break">临出门前再放</h2>
+  <ul>
+    <li><span class="box">□</span>手机</li>
+    <li><span class="box">□</span>充电宝</li>
+    <li><span class="box">□</span>夫妻身份证</li>
+    <li><span class="box">□</span>医保卡</li>
+    <li><span class="box">□</span>银行卡</li>
+    <li><span class="box">□</span>产检资料袋</li>
+    <li><span class="box">□</span>妈妈日常用药</li>
+    <li><span class="box">□</span>眼镜 / 隐形眼镜用品</li>
+    <li><span class="box">□</span>水杯</li>
+    <li><span class="box">□</span>少量食物和饮料</li>
+  </ul>
+
+  <h2>问医院再买</h2>
+  <ul>
+    <li><span class="box">□</span>便盆是否必须自备？</li>
+    <li><span class="box">□</span>收腹带是否必须？顺产和剖宫产是否不同？</li>
+    <li><span class="box">□</span>弹力袜是否需要提前买，还是医生评估后再买？</li>
+    <li><span class="box">□</span>防污垫是否必须，尺寸是否有要求？</li>
+    <li><span class="box">□</span>刀纸是否需要？</li>
+    <li><span class="box">□</span>奶瓶、奶粉是否允许带？什么情况下需要？</li>
+    <li><span class="box">□</span>吸奶器是否需要带去医院？</li>
+    <li><span class="box">□</span>陪护爸爸能不能过夜？</li>
+    <li><span class="box">□</span>病房是否有热水、微波炉、冰箱、陪护床？</li>
+    <li><span class="box">□</span>产房 / 手术室随身包最终要带哪些？</li>
+  </ul>
+
+  <h2>出院后再补</h2>
+  <ul>
+    <li><span class="box">□</span>妈妈居家睡衣、哺乳内衣、防溢乳垫</li>
+    <li><span class="box">□</span>居家护理垫、日常卫生巾 / 安睡裤</li>
+    <li><span class="box">□</span>宝宝固定睡眠位置</li>
+    <li><span class="box">□</span>宝宝浴巾、洗澡盆</li>
+    <li><span class="box">□</span>安全提篮 / 安全座椅<span class="note">如果开车回家，出院前要装好。</span></li>
+  </ul>
+
+  <h2>先不要大量购买</h2>
+  <ul>
+    <li><span class="box">□</span>大量宝宝衣服</li>
+    <li><span class="box">□</span>大量纸尿裤</li>
+    <li><span class="box">□</span>很多奶瓶</li>
+    <li><span class="box">□</span>温奶器、消毒柜、恒温壶等成套小家电</li>
+    <li><span class="box">□</span>玩具、早教用品</li>
+    <li><span class="box">□</span>复杂月子餐食材</li>
+    <li><span class="box">□</span>很贵但不确定会不会用的吸奶器配件</li>
+  </ul>
+</main>
+</body>
+</html>
